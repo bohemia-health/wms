@@ -25,7 +25,10 @@ export function StaffShell({
       }
     >
       <AppSidebar variant="inset" user={user} />
-      <SidebarInset>
+      {/* min-w-0 lets this column be narrower than its widest table, so on
+          a small window a table scrolls inside its own frame in place of
+          pushing the whole page sideways. */}
+      <SidebarInset className="min-w-0">
         <SiteHeader />
         {children}
       </SidebarInset>

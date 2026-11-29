@@ -117,6 +117,12 @@ const data = {
     },
 
     {
+      name: "Incoming Payments",
+      url: "/finance/payments",
+      icon: <InboxIcon />,
+    },
+
+    {
       name: "Payment Methods",
       url: "/banking/payment",
       icon: <Wallet />,

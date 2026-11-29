@@ -34,6 +34,10 @@ const TONES: Record<string, string> = {
   INACTIVE: "bg-muted text-muted-foreground",
   FUNDED: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300",
   UNFUNDED: "bg-amber-500/15 text-amber-800 dark:text-amber-300",
+  // payments (OPEN is shared with orders above)
+  UNDERPAID: "bg-amber-500/15 text-amber-800 dark:text-amber-300",
+  PAID: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300",
+  EXPIRED: "bg-muted text-muted-foreground",
   // verification
   "PENDING VERIFICATION": "bg-muted text-muted-foreground",
   VERIFIED: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300",
