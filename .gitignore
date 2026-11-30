@@ -41,4 +41,4 @@ yarn-error.log*
 next-env.d.ts
 
 # Remove AGENTS.md and hide TO-DO.md
-TODO.md
+TODO.md.claude/
